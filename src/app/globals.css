@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+@layer base {
+
+    html, body {
+        @apply scroll-smooth;
+        overscroll-behavior: none;
+        @apply text-foreground;
+        background: #203a43;
+    }
+
+    :root {
+        --azul-claro: 180 100% 50%;
+        --verde-claro: 145 100% 50%;
+        --texto-claro: 0 0% 94.1%;
+        --azul-botao: 200 100% 50%;
+        --amarelo-status: 52 93% 60%;
+        --vermelho-status: 0 100% 67%;
+
+        --background: 204 10% 3.9%;
+        --foreground: 210 20% 98%;
+        --card: 204 10% 3.9%;
+        --card-foreground: 210 20% 98%;
+        --border: 222.2 47.4% 11.2%;
+        --ring: 215 27.9% 53.1%;
+        --radius: 0.5rem;
+
+
+        /* ***********PROPRIEDADE DO SHADCN*********** */
+        --popover: 222.2 84% 4.9%;
+        --popover-foreground: 210 40% 98%;
+
+        --primary: 180 100% 50%;
+        --primary-foreground: 222.2 47.4% 11.2%;
+
+        --secondary: 145 100% 50%;
+        --secondary-foreground: 210 40% 98%;
+
+        --muted: 217.2 32.6% 17.5%;
+        --muted-foreground: 215.4 16.3% 46.9%;
+
+        --accent: 217.2 32.6% 17.5%;
+        --accent-foreground: 210 40% 98%;
+
+        --destructive: 0 62.8% 30.6%;
+        --destructive-foreground: 210 40% 98%;
+
+        --input: 217.2 32.6% 17.5%;
+    }
+}
